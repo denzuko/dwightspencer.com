@@ -1,8 +1,8 @@
 name: dwightaspencercom
-version: 2026.11.28-14.50.48
-system-index-url: http://dwightaspencer.com/lisp/dwightaspencercom/2026.11.28-14.50.48/systems.txt
-release-index-url: http://dwightaspencer.com/lisp/dwightaspencercom/2026.11.28-14.50.48/releases.txt
+version: 2026.11.29-14.50.53
+system-index-url: http://dwightaspencer.com/lisp/dwightaspencercom/2026.11.29-14.50.53/systems.txt
+release-index-url: http://dwightaspencer.com/lisp/dwightaspencercom/2026.11.29-14.50.53/releases.txt
 archive-base-url: http://dwightaspencer.com/lisp
-canonical-distinfo-url: http://dwightaspencer.com/lisp/dwightaspencercom/2026.11.28-14.50.48/dwightaspencercom.txt
+canonical-distinfo-url: http://dwightaspencer.com/lisp/dwightaspencercom/2026.11.29-14.50.53/dwightaspencercom.txt
 distinfo-subscription-url: http://dwightaspencer.com/lisp/dwightaspencercom.txt
 available-versions-url: http://dwightaspencer.com/lisp/dwightaspencercom-versions.txt
