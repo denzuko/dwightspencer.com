@@ -1,2 +1,0 @@
-# project url size file-md5 content-sha1 prefix [system-file1...system-fileN]
-DwightASpencerCom http://dwightaspencer.com/lisp/archives/DwightASpencerCom/DwightASpencerCom-7f2948ad1e6fb94bac636e38ac054a94af444ae8.tgz 32592 e778726220b9f094fb7740373befc973 db463ac9571636c8690f87ebdbd2b4467c93bd6e DwightASpencerCom-7f2948ad1e6fb94bac636e38ac054a94af444ae8 DwightASpencerCom/dwightaspencercom.asd
